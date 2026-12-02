@@ -19,3 +19,4 @@ After fighting with Excel for a year or so and not finding any free tools that s
 I hope this library can be of help for other geeks out there trying to keep control of the exponential growth of their companies ;)
 
 Hugo Zaragoza, hugo.zaragoza@websays.com, hugo@hugo-zaragoza.net.
+
